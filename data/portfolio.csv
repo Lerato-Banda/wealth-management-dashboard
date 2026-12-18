@@ -1,0 +1,9 @@
+ticker,name,asset_class,sector,quantity,latest_price,cost_basis_per_unit
+NTHC,Northwind Health,Equity,Healthcare,100,50,40
+BRDG,Bridge and Co Retail,Equity,Consumer,200,25,30
+GLNT,Greenlane Transit,Equity,Industrials,40,100,80
+CSTL,Castle Software,Equity,Technology,80,75,50
+HMGL,Harbour Municipal Gilt,Fixed Income,Government,100,100,98
+CRDB,Creditbrook Bond,Fixed Income,Financials,40,125,100
+LDNP,Linden Property Trust,Real Estate,Real Estate,150,20,24
+STLG,Sterling Reserve Fund,Cash,Cash,2000,1,1
